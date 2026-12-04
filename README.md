@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi, I’m Aleksandr 👋
+
+I build developer tools and AI products, including Wordzzz and agents-t9.
+
+### Support my work
+
+Sponsorship helps me maintain open-source tools, improve documentation and examples, and investigate compatibility issues.
+
+[♥ Sponsor my open-source work](https://github.com/sponsors/elcodabra)
 
 [![Aleksandr Konovalov profile views](https://u8views.com/api/v1/github/profiles/10302296/views/day-week-month-total-count.svg)](https://u8views.com/github/elcodabra)
 
